@@ -1,0 +1,34 @@
+Maya Lin
+Senior Backend & AI Engineer
+San Francisco, CA | maya.lin@example.com | github.com/mayalin-dev
+
+Summary
+Backend and AI Engineer with 5 years of experience designing high-throughput Python APIs, LLM-powered RAG pipelines, and data-intensive microservices. Proven track record shipping production FastAPI services, structured extraction workflows, and vector search systems on AWS.
+
+Skills
+Languages: Python, TypeScript, SQL
+Frameworks & APIs: FastAPI, Pydantic, React, Node.js
+AI & Retrieval: OpenAI API, RAG, Prompt Engineering, ChromaDB, pgvector, Embeddings, Structured Outputs
+Databases & Storage: PostgreSQL, SQLite, Redis
+Cloud & DevOps: Docker, AWS (ECS, S3, RDS), GitHub Actions, Pytest, Structured Logging
+
+Experience
+Senior Software Engineer — PulseAI Labs (2023 – Present)
+- Architected and maintained a multi-tenant RAG document intelligence platform in Python and FastAPI serving 40,000+ daily queries with p95 latency under 850 ms.
+- Built hybrid retrieval pipelines combining PostgreSQL full-text/metadata filtering with pgvector semantic search, improving top-5 recall by 24%.
+- Implemented Pydantic v2 structured output extraction pipelines using OpenAI models with automated token/cost tracking and JSON telemetry logging.
+- Reduced LLM inference spend by 32% through semantic caching in Redis, prompt token budgeting, and response caching in PostgreSQL.
+- Containerized backend services with Docker and automated CI/CD test suites using Pytest and GitHub Actions.
+
+Software Engineer — CloudLedger Systems (2021 – 2023)
+- Developed RESTful microservices in Python (FastAPI) and TypeScript (Node.js) handling financial document ingestion and validation.
+- Designed PostgreSQL schemas, migration scripts, and Redis job queues for asynchronous PDF parsing and text chunking.
+- Built internal analytics dashboards with React and TypeScript to monitor ingestion throughput and parser failure rates.
+
+Projects
+DocTrace — Open-Source RAG Evaluation Toolkit
+- Created a Python CLI and evaluation harness measuring retrieval precision, citation faithfulness, and prompt-injection resilience on ChromaDB and SQLite.
+
+Education
+B.S. in Computer Science, University of California, Berkeley (2020)
+

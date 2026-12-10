@@ -1,0 +1,26 @@
+Staff ML Platform & Infrastructure Engineer — HyperGrid Compute
+
+Summary
+Join our core ML Infrastructure team to operate multi-cluster GPU inference, distributed training pipelines, and high-throughput streaming telemetry at petabyte scale.
+
+Responsibilities
+- Architect and operate multi-region Kubernetes clusters for GPU model serving and batch inference workloads.
+- Build and maintain distributed model serving infrastructure using vLLM and NVIDIA Triton Inference Server.
+- Author Infrastructure-as-Code modules in Terraform and high-performance control-plane services in Go.
+- Design real-time feature and telemetry pipelines using Apache Kafka and Apache Spark.
+- Implement full-stack observability, SLO alerting, and GPU utilization dashboards with Prometheus and Grafana.
+
+Requirements
+- 6+ years of experience in ML Infrastructure, Platform Engineering, or Distributed Systems.
+- Deep hands-on expertise with Kubernetes (EKS/GKE), Helm, and container orchestration at scale.
+- Strong proficiency in Go and Python for control-plane and platform automation.
+- Production experience with Terraform for multi-account cloud provisioning.
+- Experience operating Apache Kafka for high-throughput event streaming.
+- Proven experience with Prometheus and Grafana observability stacks.
+
+Preferred Qualifications
+- Production experience serving LLMs with vLLM or NVIDIA Triton Inference Server.
+- Familiarity with Apache Spark or Ray for distributed data/ML workloads.
+- Experience with Docker and AWS infrastructure.
+- Background in C++ or CUDA performance optimization.
+

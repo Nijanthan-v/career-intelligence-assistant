@@ -1,0 +1,25 @@
+Senior GenAI Backend Engineer — NovaScale AI
+
+Summary
+We are hiring a Senior GenAI Backend Engineer to build reliable LLM workflows, retrieval-augmented generation (RAG) systems, and low-latency Python APIs powering enterprise document intelligence.
+
+Responsibilities
+- Design, build, and scale FastAPI microservices and LLM orchestration pipelines in Python.
+- Implement hybrid retrieval systems combining structured SQL filtering and vector search (pgvector or ChromaDB).
+- Build strict Pydantic schemas for structured extraction, citation verification, and evaluation harnesses.
+- Monitor token usage, latency, and retrieval quality using structured logging and automated evaluations.
+- Collaborate with frontend engineers building React and TypeScript interfaces.
+
+Requirements
+- 4+ years of backend software engineering experience in Python.
+- Strong production experience with FastAPI and Pydantic.
+- Hands-on experience building RAG pipelines, embeddings, and prompt engineering with OpenAI API or equivalent LLMs.
+- Solid understanding of PostgreSQL and Redis for caching and state management.
+- Experience with Docker and automated testing using Pytest.
+
+Preferred Qualifications
+- Experience with pgvector or ChromaDB vector stores.
+- Familiarity with TypeScript and React for internal tooling.
+- Experience deploying containerized services on AWS (ECS, S3, RDS) with GitHub Actions.
+- Track record building LLM evaluation pipelines and prompt-injection guardrails.
+
